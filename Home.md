@@ -1,3 +1,3 @@
 Welcome to the e1finance wiki!
 
-# E1Finance Design Documents
+# E1 Finance Design Documents
