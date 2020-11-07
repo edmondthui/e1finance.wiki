@@ -14,7 +14,7 @@
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `value`       | integer   | not null                       |
+| `value`       | float     | not null                       |
 | `investor_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -35,7 +35,7 @@
 | `id`           | integer   | not null, primary key          |
 | `ticker`       | string    | not null, indexed, unique      |
 | `name`         | string    | not null, indexed, unique      |
-| `price`        | integer   | not null                       |
+| `price`        | float     | not null                       |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
 | `pie_id`       | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
