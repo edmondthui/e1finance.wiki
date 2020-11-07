@@ -12,3 +12,4 @@
 * index on session_token, unique: true
 ## `portfolio`
 ## `pie`
+## `stock`
