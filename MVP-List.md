@@ -23,6 +23,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * Favorited stocks and pies will show up on the top of the search page
 ## Buy Stocks, Sell Stocks, Rebalance, and Activity History
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
-* This will automatically allocate the money to the percentages they set in their pie and all buys / sells will show up in activity history
+* This will automatically allocate the money to the percentages they set in their pie
 * If the user changes their pie the actual stocks they hold will not change 
 * Have a separate rebalance button that buys / sells stocks to automatically balance the portfolio to the new allocation
+* All buys / sells will show up in activity history
