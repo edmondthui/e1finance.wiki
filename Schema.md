@@ -25,9 +25,21 @@
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
-| `stock_id`     | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
-* `stock_id references `stocks`
 ## `stock`
+| **column name**  | **data type** | **details**                        |
+|--------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `ticker`       | string    | not null, indexed, unique      |
+| `name`         | string    | not null, indexed, unique      |
+| `price`        | integer   | not null                       |
+| `portfolio_id` | integer   | not null, indexed, foreign key |
+| `pie_id`       | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+* `portfolio_id` references `portfolio`
+* `pie_id` references `pie`
+* index on `ticker, unique: true`
+* index on `name, unique: true`
