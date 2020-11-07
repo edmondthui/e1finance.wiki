@@ -16,7 +16,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * Users will be able to share their pies with a show page
 * This show page will show the historical performance of the pie/stock they shared
 * Other users can "favourite/like" a pie and this allows them to search for that pie and add it to their portfolio
-## Search Stocks/FavoritedPies
+## Search Stocks / Favorited Pies
 * Users will be able to search through stock tickers and favourited pies and them it to their portfolio through the edit page
 ## Buy / Sell Stocks / Activity History
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
