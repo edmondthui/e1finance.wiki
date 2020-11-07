@@ -47,3 +47,16 @@
 * `pie_id` references `pie`
 * index on `ticker, unique: true`
 * index on `name, unique: true`
+## `holdings`
+| **column name** | **data type** | **details**                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `quantity`    | float     | not null                       |
+| `investor_id` | integer   | not null, indexed, foreign key |
+| `stock_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `investor_id` references `users`
+* `stock_id` references `stock`
+* index on `investor_id`
+* index on `stock_id`
