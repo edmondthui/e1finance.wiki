@@ -1,7 +1,7 @@
 # MVP List
 E1 Finance is a M1 Finance clone, a finance and investing platform that provides tech-enabled investing tools to help investors build long term wealth.
 ## Hosting on Heroku
-## Account creation, login, authentication, and guest/demo login
+## Account Creation, Login, Authentication, and Guest / Demo Login
 * Users can sign up, sign in, and log out
 * Users can use a demo login to login without signing up
 * Users can only create a pie or buy / sell a stock when logged in
