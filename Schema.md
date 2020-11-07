@@ -21,4 +21,10 @@
 * `investor_id` references `users`
 * index on `investor_id`
 ## `pie`
+| **column name** | **data type** | **details**                        |
+|-------------|-----------|--------------------------------|
+| `id          | integer   | not null, primary key          |
+| `stock_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 ## `stock`
