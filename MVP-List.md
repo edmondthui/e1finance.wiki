@@ -12,6 +12,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * The dashboard will allow you to see your pie/investments
 ## Pies and Investments
 * Each portfolio will be made up of many pies and stocks totalling to 100%
+* Each pie is made up of slices which can be other pies or stocks
 * Users can allocate to whatever pies and stocks they want through an edit page to add/remove 
 * Users will be able to share their pies with a show page
 * This show page will show the historical performance of the pie/stock they shared
