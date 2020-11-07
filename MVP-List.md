@@ -19,7 +19,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 ## Research, Search Stocks, Favorited Items, and News
 * There will be a research page linked in the nav bar and nested inside will be the news, stocks, and other pies
 * Default research page will show the SPY which tracks the S&P 500, the DIA which tracks the Dow Jones, and QQQ which tracks the NASDAQ 100 and the day's top news
-* Users will be able to search through stock tickers and favourited pies and them it to their portfolio through the edit page
+* Users will be able to search through stock tickers and pies and favourite them to easily add them to their portfolio through the portfolio edit page
 * Favorited stocks and pies will show up on the top of the search page
 ## Buy Stocks, Sell Stocks, Rebalance, and Activity History
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
