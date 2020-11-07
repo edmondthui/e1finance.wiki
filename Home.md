@@ -1,4 +1,4 @@
-Welcome to the E1Finance wiki!
+Welcome to the E1 Finance wiki!
 
 # E1 Finance Design Documents
 [Live Demo](#)
