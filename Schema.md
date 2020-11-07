@@ -28,6 +28,7 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
+* index on `portfolio_id`
 ## `stock`
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
