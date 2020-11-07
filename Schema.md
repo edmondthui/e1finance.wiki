@@ -11,5 +11,14 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 ## `portfolio`
+| **column name** | **data type** | **details**                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `value`       | integer   | not null                       |
+| `investor_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `investor_id` references `users`
+* index on `investor_id`
 ## `pie`
 ## `stock`
