@@ -21,10 +21,13 @@
 * `investor_id` references `users`
 * index on `investor_id`
 ## `pie`
-| **column name** | **data type** | **details**                        |
-|-------------|-----------|--------------------------------|
-| `id          | integer   | not null, primary key          |
-| `stock_id`    | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| **column name**  | **data type** | **details**                        |
+|--------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `portfolio_id` | integer   | not null, indexed, foreign key |
+| `stock_id`     | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+* `portfolio_id` references `portfolio`
+* `stock_id references `stocks`
 ## `stock`
