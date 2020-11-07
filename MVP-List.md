@@ -2,10 +2,13 @@
 E1 Finance is a M1 Finance clone, a finance and investing platform that provides tech-enabled investing tools to help investors build long term wealth.
 ## Hosting on Heroku
 ## Account creation, login, authentication, and guest/demo login
+* Users can sign up, sign in, and log out
+* Users can use a demo login to login without signing up
+* Users can only create a pie or buy / sell a stock when logged in
 ## Dashboard and Profile
 * Users will have a private dashboard showing their portfolio
 * The dashboard will show the total portfolio value and a value graph
-* The profile will allow you to see your different investment accounts (Brokerage, Roth IRA, ... etc)
+* The profile will allow you to see your different investment portfolios (Brokerage, Roth IRA, ... etc)
 * The dashboard will allow you to see your pie/investments
 ## Pies and investments
 * Each portfolio will be made up of many pies and stocks totalling to 100%
