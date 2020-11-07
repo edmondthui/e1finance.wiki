@@ -22,7 +22,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * Users will be able to search stock tickers and pies and select multiple to add them to their portfolio through the portfolio edit page
 ## Buy Stocks, Sell Stocks, Rebalance
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
-* Buying or selling will automatically allocate the money to the percentages they set in their pie by buying stocks
+* Buying or selling will automatically allocate the money to the percentages they set in their pie by buying underweight stocks and selling overweight stocks
 * Users can also buy / sell individual stocks or slices of their pie manually
 * If the user changes their pie the actual stocks they hold will not change, and vice versa
 * Have a separate rebalance button that buys / sells stocks to balance the portfolio to the set allocation
