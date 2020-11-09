@@ -14,6 +14,12 @@
                 id: 1,
                 value: 1000.00,
                 portfolio_name: "Dividend Investing"
+            },
+            "ROTH IRA":  {
+                id: 2,
+                value: 1500.00,
+                portfolio_name: "ROTH IRA"
+            }
         },
 
         slices:  {
