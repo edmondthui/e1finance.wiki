@@ -14,19 +14,19 @@
 ## `portfolio`
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `name`        | string    | not null                       |
-| `value`       | float     | not null                       |
-| `investor_id` | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| `id`              | integer   | not null, primary key          |
+| `portfolio_ name` | string    | not null                       |
+| `value`           | float     | not null                       |
+| `investor_id`     | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 * `investor_id` references `users`
 * index on `investor_id`
 ## `pie`
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `name`         | string    | not null                       |
+| `pie_name`     | string    | not null                       |
 | `value`        | float     |                                |
 | `percentage`   | float     |                                |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
