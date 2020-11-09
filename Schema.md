@@ -26,7 +26,7 @@
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `value`        | float     | not null                       |
-| `percentage`   | float     | not null, limit: 1             |
+| `percentage`   | float     | not null                       |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
 | `stock_id`     | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
@@ -42,7 +42,7 @@
 | `ticker`       | string    | not null, indexed, unique      |
 | `name`         | string    | not null, indexed, unique      |
 | `price`        | float     | not null                       |
-| `percentage`   | float     | not null, limit: 1             |
+| `percentage`   | float     | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
