@@ -21,16 +21,19 @@
                 id: 1,
                 pie_name: "Financial",
                 value: 100.00,
+                percentage: .10
             },
             2:  {
                 id: 2,
                 pie_name: "Industrial",
-                value: 200.00
+                value: 200.00,
+                percentage: .20
             },
             3:  {
                 id: 3,
                 pie_name: "Tech",
-                value: 700.00
+                value: 700.00,
+                percentage: .70
             }
         },
 
