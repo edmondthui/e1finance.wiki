@@ -15,6 +15,7 @@
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
+| `name`        | string    | not null                       |
 | `value`       | float     | not null                       |
 | `investor_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
@@ -25,6 +26,7 @@
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
+| `name`         | string    | not null                       |
 | `value`        | float     |                                |
 | `percentage`   | float     |                                |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
