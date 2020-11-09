@@ -25,8 +25,8 @@
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `value`        | float     | not null                       |
-| `percentage`   | float     | not null                       |
+| `value`        | float     |                                |
+| `percentage`   | float     |                                |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
 | `stock_id`     | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
