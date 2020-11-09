@@ -42,7 +42,6 @@
 | `ticker`       | string    | not null, indexed, unique      |
 | `name`         | string    | not null, indexed, unique      |
 | `price`        | float     | not null                       |
-| `percentage`   | float     | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
