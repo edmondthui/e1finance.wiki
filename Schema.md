@@ -15,7 +15,7 @@
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `portfolio_ name` | string    | not null                       |
+| `portfolio_name` | string    | not null                       |
 | `value`           | float     | not null                       |
 | `investor_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
