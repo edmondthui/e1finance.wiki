@@ -1,5 +1,5 @@
 ```{
-    <div class="text-blue mb-2">entities</div>:  {
+    entities:  {
 
         users:  {
             1:  {
