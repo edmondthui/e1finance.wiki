@@ -1,18 +1,44 @@
 ```{
-    entities: {
-        users: {
+    entities:  {
+
+        users:  {
             1:  {
-              id: 1,
-              email: "BobRoss@gmail.com",
-              buying_power: 1000000.00
+                id: 1,
+                email: "BobRoss@gmail.com",
+                buying_power: 1000000.00,
             }
         },
 
-        portfolio: {
+        portfolio:  {
             "Dividend Investing":  {
                 id: 1,
                 value: 1000.00,
-                name: "Dividend Investing"
+                portfolio_name: "Dividend Investing"
+        },
+
+        slices:  {
+            1:  {
+                id: 1,
+                pie_name: "Financial",
+                value: 100.00,
+            },
+            2:  {
+                id: 2,
+                pie_name: "Industrial",
+                value: 200.00
+            },
+            3:  {
+                id: 3,
+                pie_name: "Tech",
+                value: 700.00
+            }
+        },
+
+        holding:  {
+            1:  {
+                stock_id: 1,
+                quantity: 10
+            }
         },
 
         ui:  {
