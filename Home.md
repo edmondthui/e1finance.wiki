@@ -3,4 +3,5 @@ Welcome to the E1 Finance wiki!
 # E1 Finance Design Documents
 [Live Demo](#)
 * [MVP List](https://github.com/edmondthui/e1finance/wiki/MVP-List)
+* [Sample State](https://github.com/edmondthui/e1finance/wiki/Sample-State)
 * [Schema](https://github.com/edmondthui/e1finance/wiki/Schema)
