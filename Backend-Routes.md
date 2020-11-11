@@ -23,4 +23,4 @@
 ## `holdings`
 * `POST /api/holdings` - allows user to buy stocks
 * `UPDATE /api/holdings` - allows user to buy / sell stocks
-* `DELETE /api/holdings/:id` - allows user to sell all holding
+* `DELETE /api/holdings/:id` - allows user to sell a holding
