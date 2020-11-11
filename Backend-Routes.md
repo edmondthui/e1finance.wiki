@@ -22,5 +22,5 @@
 * `GET /api/stock/:id` - gets single stock's information
 ## `holdings`
 * `POST /api/holdings` - allows user to buy stocks
-* `PATCH /api/holdings/:id` - allows user to buy / sell stocks
+* `PATCH /api/holdings/:id` - allows user to buy / sell stocks they hold
 * `DELETE /api/holdings/:id` - allows user to sell stocks
