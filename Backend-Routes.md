@@ -16,7 +16,7 @@
 * `GET /api/pie/:id` - gets pie information
 * `POST /api/pie` - create new pie
 * `PATCH /api/pie/:id` - edit pie add / remove stocks
-* `DELETE /api/pie/:id` - remove pie
+* `DELETE /api/pie/:id` - delete pie
 ## `stock`
 * `GET /api/stock` - gets all stocks
 * `GET /api/stock/:id` - gets single stock's information
