@@ -10,12 +10,12 @@
 ## `portfolio`
 * `GET /api/portfolio/:id` - gets portfolio information
 * `POST /api/portfolio` - create new investment portfolio
-* `PATCH /api/portfolio/:id` - edit portfolio information 
+* `PATCH /api/portfolio/:id` - edit portfolio information add / remove pies
 * `DELETE /api/portfolio/:id` - delete portfolio
 ## `pie`
 * `GET /api/pie/:id` - gets pie information
 * `POST /api/pie` - create new pie
-* `PATCH /api/pie/:id` - edit pie
+* `PATCH /api/pie/:id` - edit pie add / remove stocks
 * `DELETE /api/pie/:id` - remove pie
 ## `stock`
 * `GET /api/stock` - gets all stocks
