@@ -41,11 +41,13 @@
 | `ticker`       | string    | not null, indexed, unique      |
 | `name`         | string    | not null, indexed, unique      |
 | `price`        | float     | not null                       |
+| `pie_id`       | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
-* `portfolio_id` references `portfolio`
+* `pie_id` references `pie`
 * index on `ticker, unique: true`
 * index on `name, unique: true`
+* index on `pie_id`
 ## `holdings`
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
