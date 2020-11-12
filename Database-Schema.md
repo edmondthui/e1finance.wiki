@@ -15,8 +15,7 @@
 | **column name** | **data type** | **details**                        |
 |-------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `portfolio_name` | string    | not null                       |
-| `value`           | float     | not null                       |
+| `portfolio_name`  | string    | not null                       |
 | `investor_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -30,11 +29,9 @@
 | `value`        | float     |                                |
 | `percentage`   | float     |                                |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
-| `stock_id`     | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
-* `stock_id` references `stock`
 * index on `portfolio_id`
 * index on `stock_id`
 ## `stock`
