@@ -22,7 +22,7 @@
             }
         },
 
-        slices:  {
+        pies:  {
             1:  {
                 id: 1,
                 pie_name: "Financial",
