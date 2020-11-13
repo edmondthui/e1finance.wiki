@@ -27,19 +27,22 @@
                 id: 1,
                 pie_name: "Financial",
                 value: 100.00,
-                percentage: .10
+                percentage: .10,
+                holding-ids: [1,2,3,4]
             },
             2:  {
                 id: 2,
                 pie_name: "Industrial",
                 value: 200.00,
-                percentage: .20
+                percentage: .20,
+                holding-ids: [1,2,3,4]
             },
             3:  {
                 id: 3,
                 pie_name: "Tech",
                 value: 700.00,
-                percentage: .70
+                percentage: .70,
+                holding-ids: [1,2,3,4]
             }
         },
 
