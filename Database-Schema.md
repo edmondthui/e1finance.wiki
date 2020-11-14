@@ -26,7 +26,7 @@
 |--------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `pie_name`     | string    | not null                       |
-| `percentage`   | float     |                                |
+| `percentage`   | float     | not null                       |
 | `portfolio_id` | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
