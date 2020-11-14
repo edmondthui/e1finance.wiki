@@ -1,4 +1,6 @@
-![E1 Finance Logo](https://i.imgur.com/Qlg10Fz.png)
+<p align="center">
+  <img width="200" height="200" src="https://i.imgur.com/Qlg10Fz.png">
+</p>
 Welcome to the E1 Finance wiki!
 
 # E1 Finance Design Documents
