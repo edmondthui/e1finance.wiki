@@ -32,7 +32,6 @@
 | `updated_at`   | datetime  | not null                       |
 * `portfolio_id` references `portfolio`
 * index on `portfolio_id`
-* index on `stock_id`
 ## `stock`
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
