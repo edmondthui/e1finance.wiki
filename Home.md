@@ -1,3 +1,4 @@
+![E1 Finance Logo](https://imgur.com/Qlg10Fz)
 Welcome to the E1 Finance wiki!
 
 # E1 Finance Design Documents
