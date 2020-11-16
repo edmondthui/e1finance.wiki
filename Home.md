@@ -4,7 +4,7 @@
 Welcome to the E1 Finance wiki!
 
 # E1 Finance Design Documents
-[Live Demo](#)
+[Live Demo](https://e1finance.herokuapp.com/#/)
 * [MVP List](https://github.com/edmondthui/e1finance/wiki/MVP-List)
 * [Sample State](https://github.com/edmondthui/e1finance/wiki/Sample-State)
 * [Database Schema](https://github.com/edmondthui/e1finance/wiki/Schema)
