@@ -20,7 +20,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * `user_id` references `users`
-* index on `investor_id`
+* index on `user_id`
 ## `pie`
 | **column name**  | **data type** | **details**                        |
 |--------------|-----------|--------------------------------|
@@ -48,14 +48,14 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `quantity`    | float     | not null                       |
-| `investor_id` | integer   | not null, indexed, foreign key |
+| `user_id` | integer   | not null, indexed, foreign key |
 | `stock_id`    | integer   | not null, indexed, foreign key |
 | `pie_id`      | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * `pie_id` references `pie`
-* `investor_id` references `users`
+* `user_id` references `users`
 * `stock_id` references `stock`
-* index on `investor_id`
+* index on `user_id`
 * index on `stock_id`
 * index on `pie_id`
