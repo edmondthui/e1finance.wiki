@@ -26,6 +26,8 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * Users can also buy / sell individual stocks or slices of their pie manually
 * If the user changes their pie the actual stocks they hold will not change, and vice versa
 * Have a separate rebalance button that buys / sells stocks to balance the portfolio to the set allocation
+## Portfolio Snapshots (BONUS)
+* Allow app to keep track of portfolio value over time by saving portfolio snapshots with value, date, & portfolio id
 ## Activity History (BONUS)
 * All buys / sells will show up in activity history
 ## Production README
