@@ -16,10 +16,10 @@
 |-------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `portfolio_name`  | string    | not null                       |
-| `investor_id`     | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* `investor_id` references `users`
+* `user_id` references `users`
 * index on `investor_id`
 ## `pie`
 | **column name**  | **data type** | **details**                        |
