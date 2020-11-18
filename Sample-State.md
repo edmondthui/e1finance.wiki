@@ -4,7 +4,7 @@
         users:  {
             1:  {
                 id: 1,
-                email: "BobRoss@gmail.com",
+                email: "warrenbuffet@gmail.com",
                 buying_power: 1000000.00,
             }
         },
