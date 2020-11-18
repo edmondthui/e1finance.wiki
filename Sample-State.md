@@ -48,8 +48,9 @@
 
         holding:  {
             1:  {
-                stock_id: 1,
-                quantity: 10
+                id: 1.
+                stock_name: Apple,
+                value: 200
             }
         },
 
