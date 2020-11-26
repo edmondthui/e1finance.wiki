@@ -2,8 +2,8 @@
 E1 Finance is a M1 Finance clone, a finance and investing platform that provides tech-enabled investing tools to help investors build long term wealth.
 ## Hosting on Heroku (0.5 Day)
 **11/16/2020**
-* Setup hosting on Heroku (1.5 days)
-## Account Creation, Login, Authentication, and Guest / Demo Login
+* Setup hosting on Heroku
+## Account Creation, Login, Authentication, and Guest / Demo Login (1.5 days)
 **11/16/2020 - 11/17/2020**
 * Users can sign up, sign in, and log out
 * Users can use a demo login to login without signing up
