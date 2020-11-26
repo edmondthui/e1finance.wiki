@@ -7,7 +7,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 **11/16/2020 - 11/17/2020**
 * Users can sign up, sign in, and log out
 * Users can use a demo login to login without signing up
-* Users can only create a pie or buy / sell a stock when logged in
+* Users can only create a pie or buy/sell a stock when logged in
 ## Dashboard and Profile (1 day)
 **11/18/2020**
 * Users will have a private dashboard showing their portfolio
@@ -30,9 +30,10 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 **11/20/2020, 11/25/2020**
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
 * Buying or selling will automatically allocate the money to the percentages they set in their pie by buying underweight stocks and selling overweight stocks
-* Users can also buy / sell individual stocks or slices of their pie manually
+* Users can also buy/sell individual stocks or slices of their pie manually
 * If the user changes their pie the actual stocks they hold will not change, and vice versa
-* Have a separate rebalance button that buys / sells stocks to balance the portfolio to the set allocation
+* Have a separate rebalance button that buys/sells stocks to balance the portfolio to the set allocation
+* Auto buy feature that automatically divides the user's buying power to the current pie's stock allocation percentages 
 ## Fetch Stock Prices (BONUS) (.5 day)
 **11/23/2020**
 * Allow app to update portfolio value with stock data fetched from IEX Stock API by saving latest stock prices in the database
