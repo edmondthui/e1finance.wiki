@@ -26,20 +26,21 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 * There will be a research page linked in the navbar and nested inside will be the news, stocks, and other pies
 * Default research page will have a sidebar showing SPY which tracks the S&P 500, the DIA which tracks the Dow Jones, and QQQ which tracks the NASDAQ 100 and the day's top news as the main content
 * Users will be able to search stock tickers and pies and select multiple choices to add to their portfolio through the portfolio edit page
-## Buy Stocks, Sell Stocks, Rebalance, Autobuy (1.5 days)
+## Buy Stocks, Sell Stocks, Rebalance, Autobuy, Withdraw, and Deposit (1.5 days)
 **11/20/2020, 11/25/2020**
 * Users will start off with $1,000,000 and once they set up a pie they can press buy or sell
 * Buying or selling will automatically allocate the money to the percentages they set in their pie by buying underweight stocks and selling overweight stocks
 * Users can also buy/sell individual stocks or slices of their pie manually
 * If the user changes their pie the actual stocks they hold will not change, and vice versa
 * Have a separate rebalance button that buys/sells stocks to balance the portfolio to the set allocation
-* Auto buy feature that automatically divides the user's buying power to the current pie's stock allocation percentages 
+* Auto buy feature that automatically divides the user's buying power to the current pie's stock allocation percentages
+* Users can deposit increasing user buying power and withdraw decreasing user buying power
 ## Fetch Stock Prices (BONUS) (.5 day)
 **11/23/2020**
 * Allow app to update portfolio value with stock data fetched from IEX Stock API by saving latest stock prices in the database
 ## Activity History and Account Holdings (BONUS) (.5 day)
 **11/23/2020**
-* All buys / sells will show up in activity history
+* All activities (buying stock, selling stock, rebalancing, auto-buying, withdrawals, deposits) will show up in activity history
 * All stocks held by the user will show up in the holdings page
 ## Production README (.5 day)
 **11/24/2020**
