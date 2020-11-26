@@ -38,6 +38,7 @@ E1 Finance is a M1 Finance clone, a finance and investing platform that provides
 ## Fetch Stock Prices (BONUS) (.5 day)
 **11/23/2020**
 * Allow app to update portfolio value with stock data fetched from IEX Stock API by saving latest stock prices in the database
+* Allow users to add new stock tickers to the database which will populate the rest of the necessary information with an API fetch
 ## Activity History and Account Holdings (BONUS) (.5 day)
 **11/23/2020**
 * All activities (buying stock, selling stock, rebalancing, auto-buying, withdrawals, deposits) will show up in activity history
